@@ -1,0 +1,38 @@
+[
+  {
+    "sender": "Mutia Amaliaa",
+    "message": "sasmita",
+    "timestamp": 1764547683,
+    "msg_id": "faca794bc343463a"
+  },
+  {
+    "sender": "Mita",
+    "message": "sayaa",
+    "timestamp": 1764547710,
+    "msg_id": "13cef8413b45272b"
+  },
+  {
+    "sender": "Mutia Amaliaa",
+    "message": "5qmlXlvTolvWFPJptT3gZLhivCY4Vi1Ll24/VCVR4Wg=",
+    "timestamp": 1764550766,
+    "msg_id": "0694638206ae39ad",
+    "encrypted": true,
+    "encrypted_data": {
+      "encrypted": true,
+      "message": "5qmlXlvTolvWFPJptT3gZLhivCY4Vi1Ll24/VCVR4Wg=",
+      "aes_key_encrypted": "X5IH4Xyqgyue5u9G150LEaegk1oGI4gFoqkXSQwgOyUfSy0zx/cK9zRr8VTwTOD8cWQqEujj/wZ0bUmSkyNOcBd+mIPLjTWW8varHdeUD/i8QkTKgUAagYNo6Cts3AgPg2nmkWPCtaCrYPSbBX+4nillf2pqnRacbKTpNetJ3AasSkadM38XEe7OwL69iSgYSTur3HFO1ZptffcCwuszCj/fd99cuNVa9chY6qmS5ICu3mqLg6pbyb6/wBMvfNluFW2IF5Qo24bpB85rU5g3Hr4RNCxL4Hebk9Jcsn5A2xyTxL5xp929S9ucoDYqYAh06mlJXpfDp1IeNEmDd0ZHQg=="
+    }
+  },
+  {
+    "sender": "Mita",
+    "message": "hnx2UEDB3Mn3ICYQ8LjbZvA4g3jxx2OCJXwbd1hhV3woc6YgiVZ/cbizdqjruVJk",
+    "timestamp": 1764550850,
+    "msg_id": "e315eba1682d3523",
+    "encrypted": true,
+    "encrypted_data": {
+      "encrypted": true,
+      "message": "hnx2UEDB3Mn3ICYQ8LjbZvA4g3jxx2OCJXwbd1hhV3woc6YgiVZ/cbizdqjruVJk",
+      "aes_key_encrypted": null
+    }
+  }
+]

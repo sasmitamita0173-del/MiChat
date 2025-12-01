@@ -1,0 +1,34 @@
+{
+  "Sasmita": {
+    "salt": "37ea87156e46ba9e",
+    "hash": "4cb4bd297d0570987e592832d2d6a5467ab818cc03f255ed6b311e0d60a62c46"
+  },
+  "Mutia": {
+    "salt": "9f7ed0efe4fec95b",
+    "hash": "55166d7be8f487b2f394e49c4a00f7b18f82cf83d839592b6aebebc2f3f62006"
+  },
+  "Sasmita mita": {
+    "salt": "c58f92545a1d6f2f",
+    "hash": "365d2f6cdf4a3e742d911f6450ba0eef7a6bf6af3de8de69e623568b69e27d77"
+  },
+  "Mutia Amalia": {
+    "salt": "8d505a9f2a78ebd9",
+    "hash": "6b8ad96e08f3a959d09dee97df541d4780776c91747cd1bc7363d39e6ab3e7fe"
+  },
+  "Aisyah Aditya": {
+    "salt": "0987c3cf2b0d6c08",
+    "hash": "b2e9c83ba6746ae99f90956fa0abbdbf7943452c34b4fa851d9ad19ea17cc667"
+  },
+  "Mita": {
+    "salt": "f04d0080c1dc0a2d",
+    "hash": "543fc7f67eb20b8187036a24cdf7d689a4618e4d2c074ebc4f66e3d1e9cdafac"
+  },
+  "Nabila Sari Putri": {
+    "salt": "0c0bfa8a1ec9f2a0",
+    "hash": "0662d730357d0179b550b1651cd3547fe38c4a82f35cc5aa7ca0afeb4a3fb77e"
+  },
+  "Mutia Amaliaa": {
+    "salt": "ca15c76de4260e1c",
+    "hash": "eb5a8887ef07c65e0e8bf56d7b5d8f87838a755f34c88e2efa8344308b8774ef"
+  }
+}
